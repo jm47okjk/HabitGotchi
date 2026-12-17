@@ -179,7 +179,7 @@ Todos os **11 testes unitários** passam com `FakeSharedPreferences` para isolar
 
 1. Clonar o repositório:
    ```bash
-   git clone [https://github.com/jm47okjk/HabitGotchi.git](https://github.com/jm47okjk/HabitGotchi.git)
+   git clone https://github.com/jm47okjk/HabitGotchi.git
    ```
 2. Abrir a pasta no **Android Studio** e aguardar a sincronização do Gradle.
 3. Selecionar um emulador ou dispositivo físico com **API 24+**.
