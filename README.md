@@ -31,14 +31,14 @@ Todo o progresso é persistido localmente em `SharedPreferences`, com reposiçã
 
 | `NEEDY` (< 33%) | `NEUTRAL` (≥ 33% e < 66%) | `HAPPY` (≥ 66%) |
 | :---: | :---: | :---: |
-| <img src="prints/01_needy.png" width="230" alt="Estado NEEDY"> | <img src="prints/02_normal.png" width="230" alt="Estado NEUTRAL"> | <img src="prints/03_happy.png" width="230" alt="Estado HAPPY"> |
+| <img src="print/01_needy.png" width="230" alt="Estado NEEDY"> | <img src="print/02_normal.png" width="230" alt="Estado NEUTRAL"> | <img src="print/03_happy.png" width="230" alt="Estado HAPPY"> |
 | *"O teu HabitGotchi precisa dos teus cuidados!"* | *"O teu HabitGotchi está normal."* | *"O teu HabitGotchi está radiante!"* |
 
 ### Loja & Personalização
 
 | Loja — Skins | Loja — Fundos de Quarto | Personalizado (Mago + Estação Espacial) |
 | :---: | :---: | :---: |
-| <img src="prints/04_shop_skins.png" width="230" alt="Loja de Skins"> | <img src="prints/05_shop_backgrounds.png" width="230" alt="Loja de Fundos"> | <img src="prints/06_custom_room.png" width="230" alt="Quarto Personalizado"> |
+| <img src="print/04_shop_skins.png" width="230" alt="Loja de Skins"> | <img src="print/05_shop_backgrounds.png" width="230" alt="Loja de Fundos"> | <img src="print/06_custom_room.png" width="230" alt="Quarto Personalizado"> |
 
 ---
 
@@ -102,7 +102,7 @@ Interação do Utilizador (+250 ml / Treino / +500 Passos) OU Evento Hardware (T
 
 ```text
 HabitGotchi/
-├── prints/                               # Capturas de ecrã utilizadas neste README
+├── print/                                # Capturas de ecrã utilizadas neste README
 ├── app/src/
 │   ├── main/
 │   │   ├── AndroidManifest.xml
