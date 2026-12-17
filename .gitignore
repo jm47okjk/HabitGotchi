@@ -1,0 +1,23 @@
+﻿# Gradle & Build
+.gradle/
+.kotlin/
+build/
+app/build/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+
+# Configurações locais do PC
+local.properties
+
+# Ficheiros de sistema (Windows / macOS)
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ficheiros compilados temporários
+*.apk
+*.aab
+*.dex
+*.class

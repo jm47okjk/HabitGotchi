@@ -1,0 +1,87 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Shadow -->
+    <path
+        android:fillColor="#1F000000"
+        android:pathData="M50,165 A50,15 0 1,0 150,165 A50,15 0 1,0 50,165 Z" />
+    <!-- Cat Ear Left -->
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M55,75 L40,35 L80,55 Z" />
+    <!-- Cat Ear Right -->
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M145,75 L160,35 L120,55 Z" />
+    <!-- Main Body (Deep Blue/Indigo Wizard Body) -->
+    <path
+        android:fillColor="#5C6BC0"
+        android:pathData="M100,45 C145,45 165,75 165,115 C165,155 140,165 100,165 C60,165 35,155 35,115 C35,75 55,45 100,45 Z" />
+    <!-- Belly Highlight -->
+    <path
+        android:fillColor="#9FA8DA"
+        android:pathData="M100,95 C125,95 135,115 135,135 C135,155 120,160 100,160 C80,160 65,155 65,135 C65,115 75,95 100,95 Z" />
+    <!-- Wizard Hat Brim -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M35,62 C65,52 135,52 165,62 C150,68 50,68 35,62 Z" />
+    <!-- Wizard Hat Cone -->
+    <path
+        android:fillColor="#283593"
+        android:pathData="M50,60 L100,5 L150,60 Z" />
+    <!-- Gold Hat Band -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M48,58 L152,58 L146,64 L54,64 Z" />
+    <!-- Gold Star on Hat -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M100,20 L103,27 L110,29 L104,33 L106,40 L100,36 L94,40 L96,33 L90,29 L97,27 Z" />
+    <!-- Cheeks -->
+    <path
+        android:fillColor="#FF4081"
+        android:fillAlpha="0.5"
+        android:pathData="M60,118 A8,8 0 1,0 76,118 A8,8 0 1,0 60,118 Z" />
+    <path
+        android:fillColor="#FF4081"
+        android:fillAlpha="0.5"
+        android:pathData="M124,118 A8,8 0 1,0 140,118 A8,8 0 1,0 124,118 Z" />
+    <!-- Happy Eyes (^^) -->
+    <path
+        android:strokeColor="#1A237E"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M68,102 Q75,92 82,102" />
+    <path
+        android:strokeColor="#1A237E"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M118,102 Q125,92 132,102" />
+    <!-- Cute Open Mouth -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M92,112 C92,122 108,122 108,112 Z" />
+    <!-- Magic Wand in Hand -->
+    <path
+        android:strokeColor="#795548"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M145,135 L175,105" />
+    <!-- Magic Wand Star Tip -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M175,105 L177,100 L182,102 L179,107 L182,112 L177,110 L173,113 L174,108 L170,105 L175,105 Z" />
+    <!-- Magic Sparkles -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M185,90 L187,94 L191,95 L187,96 L185,100 L184,96 L180,95 L184,94 Z" />
+    <!-- Feet -->
+    <path
+        android:fillColor="#303F9F"
+        android:pathData="M65,160 C65,153 77,153 77,160 C77,165 65,165 65,160 Z" />
+    <path
+        android:fillColor="#303F9F"
+        android:pathData="M123,160 C123,153 135,153 135,160 C135,165 123,165 123,160 Z" />
+</vector>

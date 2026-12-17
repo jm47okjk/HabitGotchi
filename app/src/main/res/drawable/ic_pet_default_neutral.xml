@@ -1,0 +1,67 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Shadow -->
+    <path
+        android:fillColor="#1F000000"
+        android:pathData="M50,165 A50,15 0 1,0 150,165 A50,15 0 1,0 50,165 Z" />
+    <!-- Left Ear -->
+    <path
+        android:fillColor="#8E24AA"
+        android:pathData="M55,75 L40,35 L80,55 Z" />
+    <path
+        android:fillColor="#FF80AB"
+        android:pathData="M57,70 L47,42 L74,57 Z" />
+    <!-- Right Ear -->
+    <path
+        android:fillColor="#8E24AA"
+        android:pathData="M145,75 L160,35 L120,55 Z" />
+    <path
+        android:fillColor="#FF80AB"
+        android:pathData="M143,70 L153,42 L126,57 Z" />
+    <!-- Main Pet Body -->
+    <path
+        android:fillColor="#AB47BC"
+        android:pathData="M100,45 C145,45 165,75 165,115 C165,155 140,165 100,165 C60,165 35,155 35,115 C35,75 55,45 100,45 Z" />
+    <!-- Belly Highlight -->
+    <path
+        android:fillColor="#E1BEE7"
+        android:pathData="M100,95 C125,95 135,115 135,135 C135,155 120,160 100,160 C80,160 65,155 65,135 C65,115 75,95 100,95 Z" />
+    <!-- Soft Cheeks -->
+    <path
+        android:fillColor="#FF4081"
+        android:fillAlpha="0.4"
+        android:pathData="M60,118 A7,7 0 1,0 74,118 A7,7 0 1,0 60,118 Z" />
+    <path
+        android:fillColor="#FF4081"
+        android:fillAlpha="0.4"
+        android:pathData="M126,118 A7,7 0 1,0 140,118 A7,7 0 1,0 126,118 Z" />
+    <!-- Neutral Eyes (Left & Right dots with highlights) -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M75,98 A6,6 0 1,0 75,110 A6,6 0 1,0 75,98 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73,100 A2,2 0 1,0 73,104 A2,2 0 1,0 73,100 Z" />
+    <path
+        android:fillColor="#263238"
+        android:pathData="M125,98 A6,6 0 1,0 125,110 A6,6 0 1,0 125,98 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M123,100 A2,2 0 1,0 123,104 A2,2 0 1,0 123,100 Z" />
+    <!-- Neutral Mouth (Flat line) -->
+    <path
+        android:strokeColor="#263238"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M94,114 L106,114" />
+    <!-- Feet/Paws -->
+    <path
+        android:fillColor="#7B1FA2"
+        android:pathData="M65,160 C65,153 77,153 77,160 C77,165 65,165 65,160 Z" />
+    <path
+        android:fillColor="#7B1FA2"
+        android:pathData="M123,160 C123,153 135,153 135,160 C135,165 123,165 123,160 Z" />
+</vector>

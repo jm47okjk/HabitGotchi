@@ -1,0 +1,75 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="400"
+    android:viewportHeight="400">
+    <!-- Deep Space Wallpaper -->
+    <path
+        android:fillColor="#0F1026"
+        android:pathData="M0,0 L400,0 L400,280 L0,280 Z" />
+
+    <!-- Stars & Nebulae on Wall -->
+    <path
+        android:fillColor="#E040FB"
+        android:fillAlpha="0.15"
+        android:pathData="M50,40 C150,10 250,80 350,30 C380,90 280,180 180,140 Z" />
+    <path
+        android:fillColor="#00E5FF"
+        android:fillAlpha="0.15"
+        android:pathData="M100,120 C200,80 300,160 380,110 C400,200 250,250 150,220 Z" />
+
+    <!-- Big Circular Futuristic Space Window -->
+    <path
+        android:fillColor="#0A0B1A"
+        android:pathData="M200,120 A80,80 0 1,0 200,120 Z" />
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M200,120 A80,80 0 1,0 200,120 Z" />
+    <!-- Planet in Window -->
+    <path
+        android:fillColor="#7C4DFF"
+        android:pathData="M170,110 A25,25 0 1,0 170,110 Z" />
+    <!-- Planet Ring -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M135,115 C145,100 195,100 205,115 C195,130 145,130 135,115 Z" />
+
+    <!-- Glowing Stars -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M60,40 L63,47 L70,49 L64,53 L66,60 L60,56 L54,60 L56,53 L50,49 L57,47 Z" />
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M330,60 L332,65 L337,66 L333,69 L334,74 L330,71 L326,74 L327,69 L323,66 L328,65 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,180 L81,183 L84,183 L82,185 L83,188 L80,186 L77,188 L78,185 L76,183 L79,183 Z" />
+    <path
+        android:fillColor="#FF80AB"
+        android:pathData="M320,170 L321,173 L324,173 L322,175 L323,178 L320,176 L317,178 L318,175 L316,173 L319,173 Z" />
+
+    <!-- Futuristic Tech Floor Base -->
+    <path
+        android:fillColor="#090914"
+        android:pathData="M0,280 L400,280 L400,400 L0,400 Z" />
+    <!-- Neon Floor Grid Lines -->
+    <path
+        android:strokeColor="#1E2045"
+        android:strokeWidth="2"
+        android:pathData="M0,310 L400,310 M0,340 L400,340 M0,370 L400,370 M50,280 L10,400 M150,280 L100,400 M250,280 L300,400 M350,280 L390,400" />
+
+    <!-- Neon Hologram Rug under Pet -->
+    <path
+        android:fillColor="#9C27B0"
+        android:fillAlpha="0.3"
+        android:pathData="M100,340 A100,30 0 1,0 300,340 A100,30 0 1,0 100,340 Z" />
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M100,340 A100,30 0 1,0 300,340 A100,30 0 1,0 100,340 Z" />
+</vector>

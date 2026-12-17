@@ -1,0 +1,65 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="400"
+    android:viewportHeight="400">
+    <!-- Warm Wallpaper Background -->
+    <path
+        android:fillColor="#2C1E26"
+        android:pathData="M0,0 L400,0 L400,280 L0,280 Z" />
+    <!-- Wallpaper Texture -->
+    <path
+        android:fillColor="#3A2832"
+        android:pathData="M50,0 L70,0 L70,280 L50,280 Z M150,0 L170,0 L170,280 L150,280 Z M250,0 L270,0 L270,280 L250,280 Z M350,0 L370,0 L370,280 L350,280 Z" />
+
+    <!-- Ambient Warm Floor Lamp on Left -->
+    <path
+        android:strokeColor="#8D6E63"
+        android:strokeWidth="4"
+        android:pathData="M60,120 L60,300 M50,300 L70,300" />
+    <!-- Lamp Shade -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M45,120 L75,120 L85,90 L35,90 Z" />
+    <!-- Warm Glow from Lamp -->
+    <path
+        android:fillColor="#FFE082"
+        android:fillAlpha="0.25"
+        android:pathData="M0,90 L180,90 L240,350 L0,350 Z" />
+
+    <!-- Cozy Window with Warm Sunset -->
+    <path
+        android:fillColor="#BF360C"
+        android:pathData="M270,40 C270,20 340,20 340,40 L340,140 L270,140 Z" />
+    <path
+        android:fillColor="#E64A19"
+        android:pathData="M274,42 C274,26 336,26 336,42 L336,90 L274,90 Z" />
+    <path
+        android:fillColor="#FF7043"
+        android:pathData="M274,90 L336,90 L336,136 L274,136 Z" />
+    <!-- Sun setting -->
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M305,90 A15,15 0 0,0 305,75 A15,15 0 0,0 290,90 Z" />
+    <path
+        android:strokeColor="#5D4037"
+        android:strokeWidth="3"
+        android:pathData="M305,25 L305,138 M272,85 L338,85" />
+
+    <!-- Warm Dark Wood Floor -->
+    <path
+        android:fillColor="#1F151B"
+        android:pathData="M0,280 L400,280 L400,400 L0,400 Z" />
+    <path
+        android:strokeColor="#35242D"
+        android:strokeWidth="2"
+        android:pathData="M0,310 L400,310 M0,340 L400,340 M0,370 L400,370 M80,280 L80,310 M220,310 L220,340 M140,340 L140,370 M300,370 L300,400" />
+
+    <!-- Plush Pink/Amber Rug -->
+    <path
+        android:fillColor="#5D3A44"
+        android:pathData="M100,340 A100,30 0 1,0 300,340 A100,30 0 1,0 100,340 Z" />
+    <path
+        android:fillColor="#8C4A5A"
+        android:pathData="M115,340 A85,24 0 1,0 285,340 A85,24 0 1,0 115,340 Z" />
+</vector>

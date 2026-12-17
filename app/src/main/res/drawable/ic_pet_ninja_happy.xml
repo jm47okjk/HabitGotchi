@@ -1,0 +1,76 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Shadow -->
+    <path
+        android:fillColor="#1F000000"
+        android:pathData="M50,165 A50,15 0 1,0 150,165 A50,15 0 1,0 50,165 Z" />
+    <!-- Ninja Ear Left -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M55,75 L40,35 L80,55 Z" />
+    <path
+        android:fillColor="#D50000"
+        android:pathData="M57,70 L47,42 L74,57 Z" />
+    <!-- Ninja Ear Right -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M145,75 L160,35 L120,55 Z" />
+    <path
+        android:fillColor="#D50000"
+        android:pathData="M143,70 L153,42 L126,57 Z" />
+    <!-- Main Body (Dark Stealth Suit) -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M100,45 C145,45 165,75 165,115 C165,155 140,165 100,165 C60,165 35,155 35,115 C35,75 55,45 100,45 Z" />
+    <!-- Face Mask Slot Cutout (Face Skin Tone) -->
+    <path
+        android:fillColor="#FFCC80"
+        android:pathData="M55,90 C55,85 145,85 145,90 C145,118 55,118 55,90 Z" />
+    <!-- Red Headband Wrap -->
+    <path
+        android:fillColor="#D50000"
+        android:pathData="M40,75 C70,68 130,68 160,75 L163,88 C130,80 70,80 37,88 Z" />
+    <!-- Headband Ribbon Tails blowing to left -->
+    <path
+        android:fillColor="#D50000"
+        android:pathData="M40,80 C25,82 15,95 10,110 C20,105 30,95 38,88 Z" />
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M38,82 C22,88 12,105 8,122 C18,114 28,102 36,92 Z" />
+    <!-- Metal Ninja Plate on Headband -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M80,72 L120,72 L116,84 L84,84 Z" />
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M92,75 L108,75 L108,81 L92,81 Z" />
+    <!-- Happy Ninja Eyes (Curved ^^) -->
+    <path
+        android:strokeColor="#212121"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M68,100 Q75,90 82,100" />
+    <path
+        android:strokeColor="#212121"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M118,100 Q125,90 132,100" />
+    <!-- Shuriken / Star Accent -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M165,45 L168,53 L176,55 L168,57 L165,65 L162,57 L154,55 L162,53 Z" />
+    <!-- Ninja Belt Accent -->
+    <path
+        android:fillColor="#D50000"
+        android:pathData="M60,145 L140,145 L138,153 L62,153 Z" />
+    <!-- Feet -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M65,160 C65,153 77,153 77,160 C77,165 65,165 65,160 Z" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M123,160 C123,153 135,153 135,160 C135,165 123,165 123,160 Z" />
+</vector>

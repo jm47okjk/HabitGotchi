@@ -1,0 +1,89 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="400dp"
+    android:viewportWidth="400"
+    android:viewportHeight="400">
+    <!-- Wallpaper Background -->
+    <path
+        android:fillColor="#1E1B2E"
+        android:pathData="M0,0 L400,0 L400,280 L0,280 Z" />
+    <!-- Wallpaper Vertical Stripes / Texture -->
+    <path
+        android:fillColor="#25213B"
+        android:pathData="M40,0 L60,0 L60,280 L40,280 Z M120,0 L140,0 L140,280 L120,280 Z M200,0 L220,0 L220,280 L200,280 Z M280,0 L300,0 L300,280 L280,280 Z M360,0 L380,0 L380,280 L360,280 Z" />
+
+    <!-- Arch Window on Left -->
+    <path
+        android:fillColor="#12101D"
+        android:pathData="M50,40 C50,20 110,20 110,40 L110,140 L50,140 Z" />
+    <!-- Night Sky in Window -->
+    <path
+        android:fillColor="#0D0914"
+        android:pathData="M54,42 C54,26 106,26 106,42 L106,136 L54,136 Z" />
+    <!-- Crescent Moon in Window -->
+    <path
+        android:fillColor="#FFF59D"
+        android:pathData="M85,45 C80,45 75,50 75,58 C75,66 82,70 88,70 C84,68 83,60 85,45 Z" />
+    <!-- Tiny Stars in Window -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65,50 L66,52 L68,52 L66,54 L67,56 L65,54 L63,56 L64,54 L62,52 L64,52 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M95,80 L96,82 L98,82 L96,84 L97,86 L95,84 L93,86 L94,84 L92,82 L94,82 Z" />
+    <!-- Window Frame Grids -->
+    <path
+        android:strokeColor="#3D375A"
+        android:strokeWidth="3"
+        android:pathData="M80,25 L80,138 M52,80 L108,80" />
+
+    <!-- Wall Shelf on Right -->
+    <path
+        android:fillColor="#45386B"
+        android:pathData="M270,90 L370,90 L370,100 L270,100 Z" />
+    <!-- Plant / Decor on Shelf -->
+    <path
+        android:fillColor="#FF7043"
+        android:pathData="M290,75 L310,75 L306,90 L294,90 Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M300,75 C290,65 295,55 300,55 C305,55 310,65 300,75 Z M300,75 C310,65 320,70 300,75 Z" />
+    <!-- Books on Shelf -->
+    <path
+        android:fillColor="#9C27B0"
+        android:pathData="M325,70 L335,70 L335,90 L325,90 Z" />
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M337,65 L347,65 L347,90 L337,90 Z" />
+
+    <!-- Floor Base -->
+    <path
+        android:fillColor="#141124"
+        android:pathData="M0,280 L400,280 L400,400 L0,400 Z" />
+    <!-- Wooden Floor Planks Lines -->
+    <path
+        android:strokeColor="#25203B"
+        android:strokeWidth="2"
+        android:pathData="M0,310 L400,310 M0,340 L400,340 M0,370 L400,370 M100,280 L100,310 M250,310 L250,340 M180,340 L180,370 M320,370 L320,400" />
+
+    <!-- Cozy Bedroom Bed on Right Floor -->
+    <path
+        android:fillColor="#2A2244"
+        android:pathData="M260,250 L390,250 C395,250 395,255 395,300 L260,300 Z" />
+    <!-- Blanket -->
+    <path
+        android:fillColor="#7E57C2"
+        android:pathData="M290,260 L395,260 L395,300 L290,300 Z" />
+    <!-- Pillow -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M270,255 L300,255 L300,275 L270,275 Z" />
+
+    <!-- Cute Round Rug under Pet (Center Stage) -->
+    <path
+        android:fillColor="#2C2548"
+        android:pathData="M100,340 A100,30 0 1,0 300,340 A100,30 0 1,0 100,340 Z" />
+    <path
+        android:fillColor="#382F5C"
+        android:pathData="M115,340 A85,24 0 1,0 285,340 A85,24 0 1,0 115,340 Z" />
+</vector>

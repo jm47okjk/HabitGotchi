@@ -1,0 +1,64 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Shadow -->
+    <path
+        android:fillColor="#1F000000"
+        android:pathData="M50,165 A50,15 0 1,0 150,165 A50,15 0 1,0 50,165 Z" />
+    <!-- Ninja Ear Left Drooping -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M55,75 L30,48 L75,60 Z" />
+    <path
+        android:fillColor="#D50000"
+        android:pathData="M55,70 L35,52 L70,60 Z" />
+    <!-- Ninja Ear Right Drooping -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M145,75 L170,48 L125,60 Z" />
+    <path
+        android:fillColor="#D50000"
+        android:pathData="M145,70 L165,52 L130,60 Z" />
+    <!-- Main Body -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M100,45 C145,45 165,75 165,115 C165,155 140,165 100,165 C60,165 35,155 35,115 C35,75 55,45 100,45 Z" />
+    <!-- Face Cutout -->
+    <path
+        android:fillColor="#FFE0B2"
+        android:pathData="M55,90 C55,85 145,85 145,90 C145,118 55,118 55,90 Z" />
+    <!-- Crooked Headband -->
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M40,78 C70,72 130,68 160,78 L162,90 C130,82 70,84 38,90 Z" />
+    <!-- Bandage on cheek -->
+    <path
+        android:fillColor="#FFF9C4"
+        android:pathData="M125,108 L138,114 L135,120 L122,114 Z" />
+    <!-- Sad Ninja Eyes (Watery teardrop) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M75,96 A7,8 0 1,0 75,112 A7,8 0 1,0 75,96 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M74,98 A2.5,2.5 0 1,0 74,103 A2.5,2.5 0 1,0 74,98 Z" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M115,96 A7,8 0 1,0 115,112 A7,8 0 1,0 115,96 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M114,98 A2.5,2.5 0 1,0 114,103 A2.5,2.5 0 1,0 114,98 Z" />
+    <!-- Teardrop -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M65,110 C65,110 61,116 61,119 C61,121.5 63,123 65,123 C67,123 69,121.5 69,119 C69,116 65,110 65,110 Z" />
+    <!-- Feet -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M65,160 C65,153 77,153 77,160 C77,165 65,165 65,160 Z" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M123,160 C123,153 135,153 135,160 C135,165 123,165 123,160 Z" />
+</vector>

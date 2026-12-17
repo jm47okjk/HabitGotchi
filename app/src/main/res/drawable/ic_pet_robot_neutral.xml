@@ -1,0 +1,55 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Shadow -->
+    <path
+        android:fillColor="#1F000000"
+        android:pathData="M50,165 A50,15 0 1,0 150,165 A50,15 0 1,0 50,165 Z" />
+    <!-- Robot Antenna Rod -->
+    <path
+        android:strokeColor="#78909C"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M100,45 L100,25" />
+    <!-- Antenna Bulb (Yellow Light for Neutral) -->
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M100,15 A10,10 0 1,0 100,35 A10,10 0 1,0 100,15 Z" />
+    <path
+        android:fillColor="#FFF59D"
+        android:pathData="M97,18 A3,3 0 1,0 97,24 A3,3 0 1,0 97,18 Z" />
+    <!-- Robot Metallic Head -->
+    <path
+        android:fillColor="#455A64"
+        android:pathData="M50,45 L150,45 C165,45 165,65 165,115 C165,155 150,165 100,165 C50,165 35,155 35,115 C35,65 35,45 50,45 Z" />
+    <!-- Metallic Bezel Outer -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M45,55 L155,55 C160,55 160,65 160,110 C160,150 145,158 100,158 C55,158 40,150 40,110 C40,65 40,55 45,55 Z" />
+    <!-- Face Digital Screen Visor -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M50,70 L150,70 C155,70 155,75 155,125 C155,130 150,130 100,130 C50,130 45,130 45,125 C45,75 45,70 50,70 Z" />
+    <!-- Digital LED Eyes (Dots) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M75,90 A6,6 0 1,0 75,102 A6,6 0 1,0 75,90 Z" />
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M125,90 A6,6 0 1,0 125,102 A6,6 0 1,0 125,90 Z" />
+    <!-- Digital LED Line Mouth -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M90,112 L110,112" />
+    <!-- Feet -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M65,160 C65,153 77,153 77,160 C77,165 65,165 65,160 Z" />
+    <path
+        android:fillColor="#263238"
+        android:pathData="M123,160 C123,153 135,153 135,160 C135,165 123,165 123,160 Z" />
+</vector>

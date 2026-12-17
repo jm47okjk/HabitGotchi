@@ -1,0 +1,62 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Shadow -->
+    <path
+        android:fillColor="#1F000000"
+        android:pathData="M50,165 A50,15 0 1,0 150,165 A50,15 0 1,0 50,165 Z" />
+    <!-- Left Ear Drooping -->
+    <path
+        android:fillColor="#8E24AA"
+        android:pathData="M55,75 L30,48 L75,60 Z" />
+    <path
+        android:fillColor="#FF80AB"
+        android:pathData="M55,70 L35,52 L70,60 Z" />
+    <!-- Right Ear Drooping -->
+    <path
+        android:fillColor="#8E24AA"
+        android:pathData="M145,75 L170,48 L125,60 Z" />
+    <path
+        android:fillColor="#FF80AB"
+        android:pathData="M145,70 L165,52 L130,60 Z" />
+    <!-- Main Pet Body (Slightly duller purple) -->
+    <path
+        android:fillColor="#9C27B0"
+        android:pathData="M100,45 C145,45 165,75 165,115 C165,155 140,165 100,165 C60,165 35,155 35,115 C35,75 55,45 100,45 Z" />
+    <!-- Belly Highlight -->
+    <path
+        android:fillColor="#D1C4E9"
+        android:pathData="M100,95 C125,95 135,115 135,135 C135,155 120,160 100,160 C80,160 65,155 65,135 C65,115 75,95 100,95 Z" />
+    <!-- Sad Eyes (Slanted big watery eyes) -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M75,96 A7,8 0 1,0 75,112 A7,8 0 1,0 75,96 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M74,98 A2.5,2.5 0 1,0 74,103 A2.5,2.5 0 1,0 74,98 Z" />
+    <path
+        android:fillColor="#263238"
+        android:pathData="M125,96 A7,8 0 1,0 125,112 A7,8 0 1,0 125,96 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M124,98 A2.5,2.5 0 1,0 124,103 A2.5,2.5 0 1,0 124,98 Z" />
+    <!-- Teardrop on cheek -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M136,112 C136,112 132,118 132,121 C132,123.5 134,125 136,125 C138,125 140,123.5 140,121 C140,118 136,112 136,112 Z" />
+    <!-- Sad Frown Mouth -->
+    <path
+        android:strokeColor="#263238"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M92,118 Q100,110 108,118" />
+    <!-- Feet/Paws -->
+    <path
+        android:fillColor="#7B1FA2"
+        android:pathData="M65,160 C65,153 77,153 77,160 C77,165 65,165 65,160 Z" />
+    <path
+        android:fillColor="#7B1FA2"
+        android:pathData="M123,160 C123,153 135,153 135,160 C135,165 123,165 123,160 Z" />
+</vector>

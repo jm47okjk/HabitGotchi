@@ -1,0 +1,65 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="400"
+    android:viewportHeight="400">
+    <!-- Deep Forest Green Wallpaper -->
+    <path
+        android:fillColor="#1B2E1E"
+        android:pathData="M0,0 L400,0 L400,280 L0,280 Z" />
+
+    <!-- Leaf / Vine Wall Patterns -->
+    <path
+        android:fillColor="#26422B"
+        android:pathData="M30,0 C50,40 20,80 40,120 C60,160 30,200 50,240 L30,240 Z" />
+    <path
+        android:fillColor="#26422B"
+        android:pathData="M370,0 C350,40 380,80 360,120 C340,160 370,200 350,240 L370,240 Z" />
+
+    <!-- Large Nature Arch Window in Center -->
+    <path
+        android:fillColor="#101F12"
+        android:pathData="M140,40 C140,15 260,15 260,40 L260,160 L140,160 Z" />
+    <!-- Sky in Window -->
+    <path
+        android:fillColor="#81D4FA"
+        android:pathData="M144,42 C144,20 256,20 256,42 L256,120 L144,120 Z" />
+    <!-- Green Hills in Window -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M144,110 C180,90 220,130 256,100 L256,156 L144,156 Z" />
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M144,125 C190,110 230,140 256,120 L256,156 L144,156 Z" />
+    <!-- Window Frame -->
+    <path
+        android:strokeColor="#5D4037"
+        android:strokeWidth="4"
+        android:pathData="M200,20 L200,158 M142,100 L258,100" />
+
+    <!-- Hanging Vine Decor -->
+    <path
+        android:strokeColor="#4CAF50"
+        android:strokeWidth="3"
+        android:pathData="M80,0 C70,30 90,60 80,90 M320,0 C330,30 310,60 320,85" />
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M75,30 A6,6 0 1,0 87,30 A6,6 0 1,0 75,30 Z M83,60 A6,6 0 1,0 95,60 A6,6 0 1,0 83,60 Z M315,30 A6,6 0 1,0 327,30 A6,6 0 1,0 315,30 Z" />
+
+    <!-- Natural Wood Plank Floor Base -->
+    <path
+        android:fillColor="#19130D"
+        android:pathData="M0,280 L400,280 L400,400 L0,400 Z" />
+    <path
+        android:strokeColor="#2E1E14"
+        android:strokeWidth="2"
+        android:pathData="M0,310 L400,310 M0,340 L400,340 M0,370 L400,370 M90,280 L90,310 M230,310 L230,340 M160,340 L160,370 M310,370 L310,400" />
+
+    <!-- Green Mossy / Grass Rug under Pet -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M100,340 A100,30 0 1,0 300,340 A100,30 0 1,0 100,340 Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M115,340 A85,24 0 1,0 285,340 A85,24 0 1,0 115,340 Z" />
+</vector>

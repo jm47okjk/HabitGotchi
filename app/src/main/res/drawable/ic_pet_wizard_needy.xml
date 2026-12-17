@@ -1,0 +1,73 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Shadow -->
+    <path
+        android:fillColor="#1F000000"
+        android:pathData="M50,165 A50,15 0 1,0 150,165 A50,15 0 1,0 50,165 Z" />
+    <!-- Cat Ear Drooping -->
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M55,75 L30,48 L75,60 Z" />
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M145,75 L170,48 L125,60 Z" />
+    <!-- Main Body -->
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M100,45 C145,45 165,75 165,115 C165,155 140,165 100,165 C60,165 35,155 35,115 C35,75 55,45 100,45 Z" />
+    <!-- Belly Highlight -->
+    <path
+        android:fillColor="#C5CAE9"
+        android:pathData="M100,95 C125,95 135,115 135,135 C135,155 120,160 100,160 C80,160 65,155 65,135 C65,115 75,95 100,95 Z" />
+    <!-- Bent Drooping Wizard Hat Brim -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M35,65 C65,55 135,55 165,65 C150,71 50,71 35,65 Z" />
+    <!-- Bent Wizard Hat Cone -->
+    <path
+        android:fillColor="#283593"
+        android:pathData="M50,62 C70,30 85,25 60,15 C90,20 120,35 150,62 Z" />
+    <!-- Gold Hat Band -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M48,60 L152,60 L146,66 L54,66 Z" />
+    <!-- Sad Watery Eyes -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M75,96 A7,8 0 1,0 75,112 A7,8 0 1,0 75,96 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M74,98 A2.5,2.5 0 1,0 74,103 A2.5,2.5 0 1,0 74,98 Z" />
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M125,96 A7,8 0 1,0 125,112 A7,8 0 1,0 125,96 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M124,98 A2.5,2.5 0 1,0 124,103 A2.5,2.5 0 1,0 124,98 Z" />
+    <!-- Teardrop -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M136,112 C136,112 132,118 132,121 C132,123.5 134,125 136,125 C138,125 140,123.5 140,121 C140,118 136,112 136,112 Z" />
+    <!-- Frown Mouth -->
+    <path
+        android:strokeColor="#1A237E"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M92,118 Q100,110 108,118" />
+    <!-- Drooping Wand -->
+    <path
+        android:strokeColor="#795548"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M145,145 L175,130" />
+    <!-- Feet -->
+    <path
+        android:fillColor="#303F9F"
+        android:pathData="M65,160 C65,153 77,153 77,160 C77,165 65,165 65,160 Z" />
+    <path
+        android:fillColor="#303F9F"
+        android:pathData="M123,160 C123,153 135,153 135,160 C135,165 123,165 123,160 Z" />
+</vector>
