@@ -11,6 +11,8 @@
 
 *Projeto desenvolvido no âmbito da Prova de Aptidão Profissional (PAP) — Curso Profissional Técnico de Informática de Gestão*
 
+[Funcionalidades](#funcionalidades) • [Stack Técnica](#stack-técnica) • [Arquitetura](#arquitetura--fluxo-de-dados) • [Gamificação & Loja](#sistema-de-gamificação--loja) • [Testes](#testes--validação) • [Como Executar](#como-executar)
+
 </div>
 
 ---
