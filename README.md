@@ -11,6 +11,8 @@
 
 *Projeto desenvolvido no âmbito da Prova de Aptidão Profissional (PAP) — Curso Profissional Técnico de Informática de Gestão*
 
+[Visão Geral](#visão-geral) • [Capturas de Ecrã](#capturas-de-ecrã) • [Funcionalidades](#funcionalidades) • [Stack Técnica](#stack-técnica) • [Arquitetura](#arquitetura--fluxo-de-dados) • [Gamificação & Loja](#sistema-de-gamificação--loja) • [Testes](#testes--validação) • [Como Executar](#como-executar)
+
 </div>
 
 ---
@@ -23,14 +25,31 @@ Todo o progresso é persistido localmente em `SharedPreferences`, com reposiçã
 
 ---
 
+## Capturas de Ecrã
+
+### Estados de Humor (`PetState`)
+
+| `NEEDY` (< 33%) | `NEUTRAL` (≥ 33% e < 66%) | `HAPPY` (≥ 66%) |
+| :---: | :---: | :---: |
+| <img src="prints/01_needy.png" width="230" alt="Estado NEEDY"> | <img src="prints/02_normal.png" width="230" alt="Estado NEUTRAL"> | <img src="prints/03_happy.png" width="230" alt="Estado HAPPY"> |
+| *"O teu HabitGotchi precisa dos teus cuidados!"* | *"O teu HabitGotchi está normal."* | *"O teu HabitGotchi está radiante!"* |
+
+### Loja & Personalização
+
+| Loja — Skins | Loja — Fundos de Quarto | Personalizado (Mago + Estação Espacial) |
+| :---: | :---: | :---: |
+| <img src="prints/04_shop_skins.png" width="230" alt="Loja de Skins"> | <img src="prints/05_shop_backgrounds.png" width="230" alt="Loja de Fundos"> | <img src="prints/06_custom_room.png" width="230" alt="Quarto Personalizado"> |
+
+---
+
 ## Funcionalidades
 
 - **Painel de Progresso & Chips em Tempo Real** — Badge de nível, barra de XP (`%d / 100 XP`), saldo de moedas, atalho para a loja e chips compactos com o resumo diário de água, treino e passos.
 - **Palco Animado da Mascote** — Quarto dinâmico em `ConstraintLayout` com animações contínuas de flutuação (`ObjectAnimator`) e animação de celebração (escala + salto vertical) sempre que uma ação é concluída.
 - **Sistema de Humor Dinâmico (`PetState`)** — Calculado através da média aritmética normalizada dos três hábitos diários:
-  - `HAPPY` ($\ge 66\%$): *"O teu HabitGotchi está radiante!"*
-  - `NEUTRAL` ($\ge 33\%$ e $< 66\%$): *"O teu HabitGotchi está normal."*
-  - `NEEDY` ($< 33\%$): *"O teu HabitGotchi precisa dos teus cuidados!"*
+  - `HAPPY` (≥ 66%): *"O teu HabitGotchi está radiante!"*
+  - `NEUTRAL` (≥ 33% e < 66%): *"O teu HabitGotchi está normal."*
+  - `NEEDY` (< 33%): *"O teu HabitGotchi precisa dos teus cuidados!"*
 - **Sensor de Passos Real + Simulador** — Integração com `Sensor.TYPE_STEP_COUNTER` e gestão da permissão `ACTIVITY_RECOGNITION` (Android 10+ / API 29+), com cálculo de baseline diária, recuperação após reinício do dispositivo e botão `+500 Passos (Simular)` compatível com o sensor físico.
 - **Economia e Gamificação** — Sistema de XP, níveis e moedas com proteção contra repetição de recompensas diárias no treino (`workoutRewardClaimedToday`) e recompensas por marcos de 1000 passos.
 - **Loja de Personalização** — Separadores de **Skins** e **Fundos de Quarto** renderizados em `RecyclerView`, com compra, desbloqueio persistente e equipamento imediato ao regressar ao ecrã principal.
@@ -82,30 +101,32 @@ Interação do Utilizador (+250 ml / Treino / +500 Passos) OU Evento Hardware (T
 ## Estrutura do Projeto
 
 ```text
-app/src/
-├── main/
-│   ├── AndroidManifest.xml
-│   ├── java/com/jm47/habitgotchi/
-│   │   ├── MainActivity.kt               # Ecrã principal (3 zonas, animações, permissões)
-│   │   ├── data/
-│   │   │   └── PreferencesManager.kt     # Persistência, economia, loja e auto-reset diário
-│   │   ├── model/
-│   │   │   ├── Habit.kt                  # Cálculo de rácios parciais, progresso global e humor
-│   │   │   ├── PetState.kt               # Estados HAPPY, NEUTRAL, NEEDY e limiares
-│   │   │   └── ShopItem.kt               # Catálogo de skins e fundos de quarto
-│   │   ├── sensors/
-│   │   │   └── StepSensorManager.kt      # TYPE_STEP_COUNTER, baseline e simulação (+500)
-│   │   └── ui/
-│   │       ├── ShopActivity.kt           # Loja (separadores Skins / Fundos e saldo)
-│   │       └── ShopAdapter.kt            # RecyclerView.Adapter dos artigos da loja
-│   └── res/
-│       ├── drawable/                     # 12 vetores de mascotes, 4 quartos, ícones e shapes
-│       ├── layout/                       # activity_main.xml, activity_shop.xml, item_shop.xml
-│       └── values/                       # colors.xml, strings.xml (PT-PT), themes.xml
-└── test/java/com/jm47/habitgotchi/
-    ├── HabitModelTest.kt                 # 3 testes unitários
-    ├── PreferencesManagerTest.kt         # 7 testes unitários
-    └── ExampleUnitTest.kt                # 1 teste unitário base
+HabitGotchi/
+├── prints/                               # Capturas de ecrã utilizadas neste README
+├── app/src/
+│   ├── main/
+│   │   ├── AndroidManifest.xml
+│   │   ├── java/com/jm47/habitgotchi/
+│   │   │   ├── MainActivity.kt           # Ecrã principal (3 zonas, animações, permissões)
+│   │   │   ├── data/
+│   │   │   │   └── PreferencesManager.kt # Persistência, economia, loja e auto-reset diário
+│   │   │   ├── model/
+│   │   │   │   ├── Habit.kt              # Cálculo de rácios parciais, progresso global e humor
+│   │   │   │   ├── PetState.kt           # Estados HAPPY, NEUTRAL, NEEDY e limiares
+│   │   │   │   └── ShopItem.kt           # Catálogo de skins e fundos de quarto
+│   │   │   ├── sensors/
+│   │   │   │   └── StepSensorManager.kt  # TYPE_STEP_COUNTER, baseline e simulação (+500)
+│   │   │   └── ui/
+│   │   │       ├── ShopActivity.kt       # Loja (separadores Skins / Fundos e saldo)
+│   │   │       └── ShopAdapter.kt        # RecyclerView.Adapter dos artigos da loja
+│   │   └── res/
+│   │       ├── drawable/                 # 12 vetores de mascotes, 4 quartos, ícones e shapes
+│   │       ├── layout/                   # activity_main.xml, activity_shop.xml, item_shop.xml
+│   │       └── values/                   # colors.xml, strings.xml (PT-PT), themes.xml
+│   └── test/java/com/jm47/habitgotchi/
+│       ├── HabitModelTest.kt             # 3 testes unitários
+│       ├── PreferencesManagerTest.kt     # 7 testes unitários
+│       └── ExampleUnitTest.kt            # 1 teste unitário base
 ```
 
 ---
@@ -158,7 +179,7 @@ Todos os **11 testes unitários** passam com `FakeSharedPreferences` para isolar
 
 1. Clonar o repositório:
    ```bash
-   git clone [https://github.com/jm47okjk/](https://github.com/jm47okjk/)<nome-do-repo>.git
+   git clone [https://github.com/jm47okjk/HabitGotchi.git](https://github.com/jm47okjk/HabitGotchi.git)
    ```
 2. Abrir a pasta no **Android Studio** e aguardar a sincronização do Gradle.
 3. Selecionar um emulador ou dispositivo físico com **API 24+**.
